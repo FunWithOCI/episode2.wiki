@@ -6,7 +6,8 @@ Today we will create an Minecraft server.
 `sudo yum update`
 
 2. Install the latest version of Java (HEADLESS)
-`yum list jdk*`--
+
+`yum list jdk*`
 
 `sudo yum install jdk-"latest version"-headless.aarch64`
 
