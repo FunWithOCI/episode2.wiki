@@ -3,6 +3,7 @@ Welcome to the episode2!
 Today we will create an Minecraft server.
 
 1. Update your server
+
 `sudo yum update`
 
 2. Install the latest version of Java (HEADLESS)
