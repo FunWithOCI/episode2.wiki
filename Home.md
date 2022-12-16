@@ -33,6 +33,7 @@ Like this 👇🏼
 6. Accept the EULA by editing eula and change from false to true.
 
 nano eula.txt 
+
 Change from false to true and save it.
 
 
