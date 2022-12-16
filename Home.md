@@ -12,8 +12,11 @@ Today we will create an Minecraft server.
 `sudo yum install jdk-"latest version"-headless.aarch64`
 
 3. Add firewall rules to your web to allow trafic and press Enter.
+
 `sudo firewall-cmd --permanent --zone=public --add-port=25565/tcp`
+
 `sudo firewall-cmd --permanent --zone=public --add-port=25565/udp`
+
 `sudo firewall-cmd --reload`
 
 
